@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Allure Suite with Sauce Demo]" guice-stage="DEVELOPMENT">
+  <parameter name="password" value="secret_sauce"/>
+  <parameter name="username" value="standard_user"/>
+  <test thread-count="5" name="Ecommerce Test Flow(failed)">
+    <classes>
+      <class name="testCases.SelectProduct_Test">
+        <methods>
+          <include name="select_product_home_pg"/>
+          <include name="setup"/>
+          <include name="exitdown"/>
+        </methods>
+      </class> <!-- testCases.SelectProduct_Test -->
+      <class name="testCases.Finishpg_Test">
+        <methods>
+          <include name="setup"/>
+          <include name="finish_pg_test"/>
+          <include name="exitdown"/>
+        </methods>
+      </class> <!-- testCases.Finishpg_Test -->
+      <class name="testCases.Checkout_Test">
+        <methods>
+          <include name="setup"/>
+          <include name="checkout_pg" invocation-numbers="0 1 2 3 4 5 6"/>
+          <include name="checkout_continuee_pg"/>
+          <include name="exitdown"/>
+        </methods>
+      </class> <!-- testCases.Checkout_Test -->
+      <class name="testCases.Cart_Test">
+        <methods>
+          <include name="setup"/>
+          <include name="exitdown"/>
+          <include name="click_Cart"/>
+        </methods>
+      </class> <!-- testCases.Cart_Test -->
+    </classes>
+  </test> <!-- Ecommerce Test Flow(failed) -->
+</suite> <!-- Failed suite [Allure Suite with Sauce Demo] -->

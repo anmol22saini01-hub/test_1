@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Allure Suite with Sauce Demo">
+
+
+    <parameter name="username" value="standard_user"/>
+    <parameter name="password" value="secret_sauce"/>
+
+    <test name="Ecommerce Test Flow">
+        <classes>
+        	<class name="testCases.Base_Test" />
+            <class name="testCases.Login_Test" />
+            <class name="testCases.SelectProduct_Test" />
+            <class name="testCases.Cart_Test" />
+            <class name="testCases.Checkout_Test" />
+            <class name="testCases.Finishpg_Test" />
+        </classes>
+    </test>
+</suite>
